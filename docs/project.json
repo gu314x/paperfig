@@ -1,0 +1,8 @@
+{
+  "project_type": "web",
+  "sub_project_type": "",
+  "name": "PaperFig",
+  "app_slug": "paperfig",
+  "version_description": "Add academic figure editor with 8 journal styles",
+  "preview_type": "pc"
+}

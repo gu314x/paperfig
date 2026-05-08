@@ -1,0 +1,12 @@
+[
+  {
+    "pageKey": "Home",
+    "title": "Home",
+    "url": "/"
+  },
+  {
+    "pageKey": "Editor",
+    "title": "Editor",
+    "url": "/editor"
+  }
+]
